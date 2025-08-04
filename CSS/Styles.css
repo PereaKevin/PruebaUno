@@ -1,0 +1,222 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: gray;
+}
+#Contenedor{
+    width: 60vw;
+    height: 90vh;
+    border: 2px solid greenyellow;
+    margin: 2.2% 20%;
+    position: relative;
+}
+.ContIzq{
+    width: 50%;
+    height: 100%;
+    border-right: 1px solid greenyellow;
+    box-sizing: border-box;
+    float: left;
+}
+.ContIzqS{
+    width: 100%;
+    height: 50%;
+    border-bottom: 1px solid greenyellow; 
+    position: relative;
+    overflow: hidden;
+}
+.Circulo1{
+    height: 35%;
+    width: 30%;
+    background-color: black;
+    border-radius: 100%;
+    border: 2px solid greenyellow;
+    position: absolute;
+    top: -10%;
+    left: -10%;
+}
+.ContIzqI{
+    width: 100%;
+    height: 50%;
+    border-top: 1px solid greenyellow;
+    position: relative;
+    overflow: hidden;
+}
+.Circulo2{
+    height: 35%;
+    width: 30%;
+    background-color: black;
+    border-radius: 100%;
+    border: 2px solid greenyellow;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+}
+
+.ContDer{
+    width: 50%;
+    height: 100%;
+    border-left: 1px solid greenyellow;
+    box-sizing: border-box;
+    float: left;
+}
+.ContDerS{
+    width: 100%;
+    height: 50%;
+    border-bottom: 1px solid greenyellow;
+    position: relative;
+    overflow: hidden;
+}
+.Circulo3{
+    height: 35%;
+    width: 30%;
+    background-color: black;
+    border-radius: 100%;
+    border: 2px solid greenyellow;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+}
+.ContDerI{
+    width: 100%;
+    height: 50%;
+    border-top: 1px solid greenyellow;
+    position: relative;
+    overflow: hidden;
+}
+.Circulo4{
+    height: 35%;
+    width: 30%;
+    background-color: black;
+    border-radius: 100%;
+    border: 2px solid greenyellow;
+    position: absolute;
+    right: -10%;
+    bottom: -10%;
+}
+.ContC{
+    width: 50%;
+    height: 50%;
+    background-color: grey;
+    border: 2px solid greenyellow;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+}
+.ContCI{
+    width: 50%;
+    height: 100%;
+    border-right: 1px solid greenyellow;
+    box-sizing: border-box;
+    float: left;
+}
+.ContCIS{
+    width: 100%;
+    height: 50%;
+    border-bottom: 1px solid greenyellow;
+    position: relative;
+}
+.Circ1{
+    height: 55%;
+    width: 50%;
+    background-color: black;
+    border-radius: 100%;
+    border: 2px solid greenyellow;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+.ContCII{
+    width: 100%;
+    height: 50%;
+    border-top: 1px solid greenyellow;
+    position: relative;
+}
+.Circ2{
+    height: 55%;
+    width: 50%;
+    background-color: black;
+    border-radius: 100%;
+    border: 2px solid greenyellow;
+    position: absolute;
+    bottom: 7%;
+    left: 7%;
+}
+
+
+.ContCD{
+    width: 50%;
+    height: 100%;
+    border-left: 1px solid greenyellow;
+    box-sizing: border-box;
+    float: left;
+}
+.ContCDS{
+    width: 100%;
+    height: 50%;
+    border-bottom: 1px solid greenyellow;
+    position: relative;
+}
+.Circ3{
+    height: 55%;
+    width: 50%;
+    background-color: black;
+    border-radius: 100%;
+    border: 2px solid greenyellow;
+    position: absolute;
+    top: 7%;
+    right: 7%;
+}
+.ContCDI{
+    width: 100%;
+    height: 50%;
+    border-top: 1px solid greenyellow;
+    position: relative;
+}
+.Circ4{
+    height: 55%;
+    width: 50%;
+    background-color: black;
+    border-radius: 100%;
+    border: 2px solid greenyellow;
+    position: relative;
+}
+
+.I{
+    width: 65%;
+    height: 25%;
+    background-color: grey;
+    border-radius: 20px;
+    border: 2px solid greenyellow;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+}
+
+.I2{
+    width: 25%;
+    height: 65%;
+    background-color: grey;
+    border-radius: 20px;
+    border: 2px solid greenyellow;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+}
